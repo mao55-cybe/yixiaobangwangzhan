@@ -1,0 +1,28 @@
+# Dependencies and local build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Isolation guard: this repository is website-only
+*.apk
+*.aab
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+data/
+sales-data/
+customer-data/
+exports/
+uploads/
+
+# Logs and editor files
+logs/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.sw?
